@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/temp-rag/
+
+# Database
+*.sqlite3
+
+# Runtime data (FAISS index, chat history, documents.json)
+rag_data/
+
+# Environment config (contains API keys)
+.env
+
+# Claude Code
+.claude/
+CLAUDE.md
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Personal files — assignments and papers
+2023402030528 吕林坤/
+2023402030528 吕林坤.doc
+2023402030528_吕林坤.pdf
+论文_吕林坤.docx
+RAG系统架构思维导图.docx
+《理工生的文献检索与成果转换》课程作业 - 副本.doc
+基于固定切片与语义重排序的个人本地 RAG 系统实现与部署/
+基于固定切片与语义重排序的个人本地 RAG 系统实现与部署.rar
+面试问答-RAG知识库系统.md
+
+# Temp files
+*.tmp
+*.log
+*~
+~$*
